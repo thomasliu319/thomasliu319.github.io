@@ -1,90 +1,170 @@
 [
   {
-    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Sun, 29 Nov 2026 21:54:57 +0000",
-    "image": ""
-  },
-  {
-    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-    "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Sun, 29 Nov 2026 21:29:31 +0000",
-    "image": ""
-  },
-  {
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Sun, 29 Nov 2026 15:36:00 +0000",
-    "image": ""
-  },
-  {
-    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Sat, 28 Nov 2026 20:45:00 +0000",
-    "image": ""
-  },
-  {
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Sat, 28 Nov 2026 17:46:47 +0000",
-    "image": ""
-  },
-  {
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "link": "https://huggingface.co/blog/video-trainium3",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Fri, 27 Nov 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "Come for the Games, Stay for the Community With GeForce NOW",
-    "link": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
+    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
     "source": "NVIDIA Blog",
     "description": "",
-    "pubDate": "Thu, 26 Nov 2026 14:00:22 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202611/5d1a7491dadde968b236692b03969385/6b083b8e3d63328113c8523b_GFN_Thursday-November_26-842x450/GFN_Thursday-November_26-842x450_thmb.jpg?v=9c53d69a-1d4d-46fa-8b78-b16faacea967"
+    "pubDate": "Tue, 01 Dec 2026 18:00:22 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/bf218fbfbc5a027c5360173485b48409/6b0f0b733d6332b54edec46c_logo-lockup-press-aws-1920x1080-1-842x450/logo-lockup-press-aws-1920x1080-1-842x450_thmb.jpg?v=625d39b8-a769-4da9-a01b-e97dfaed279e"
   },
   {
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "source": "Hugging Face Blog",
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise &#8216;exhaust&#8217;",
+    "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Thu, 26 Nov 2026 11:37:17 GMT",
+    "pubDate": "Tue, 01 Dec 2026 17:45:00 +0000",
     "image": ""
   },
   {
-    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-    "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "source": "Hugging Face Blog",
+    "title": "US judge admonishes lawyer who &#8216;almost entirely depended&#8217; on real-time AI use in court",
+    "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+    "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Thu, 26 Nov 2026 05:05:36 GMT",
+    "pubDate": "Tue, 01 Dec 2026 17:15:52 +0000",
     "image": ""
   },
   {
-    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-    "link": "https://huggingface.co/blog/training-swarms",
-    "source": "Hugging Face Blog",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "source": "Google DeepMind",
     "description": "",
-    "pubDate": "Thu, 26 Nov 2026 00:00:00 GMT",
+    "pubDate": "Tue, 01 Dec 2026 17:01:46 +0000",
     "image": ""
   },
   {
-    "title": "Where scientists draw the line on AI agents",
-    "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "source": "Google DeepMind",
+    "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "pubDate": "Tue, 01 Dec 2026 16:58:29 +0000",
+    "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo"
+  },
+  {
+    "title": "<![CDATA[OpenAI and AWS expand partnership at re:Invent]]>",
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Tue, 01 Dec 2026 16:30:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "Google expands its tools for publishers as search traffic dries up",
+    "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Tue, 01 Dec 2026 16:01:24 +0000",
+    "image": ""
+  },
+  {
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
     "source": "Hugging Face Blog",
     "description": "",
-    "pubDate": "Wed, 25 Nov 2026 18:52:55 GMT",
+    "pubDate": "Tue, 01 Dec 2026 15:56:55 GMT",
+    "image": ""
+  },
+  {
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Tue, 01 Dec 2026 15:50:26 GMT",
+    "image": ""
+  },
+  {
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Tue, 01 Dec 2026 15:10:22 +0000",
+    "image": ""
+  },
+  {
+    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+    "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
+    "image": ""
+  },
+  {
+    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+    "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+    "source": "NVIDIA Blog",
+    "description": "",
+    "pubDate": "Tue, 01 Dec 2026 10:00:52 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/e1193c8c77964fd21c5f23a9d031dc89/6b0e9aeb3d63328a880270d5_telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307-842x450/telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307-842x450_thmb.jpg?v=f94cb3d6-d176-4196-a924-b85619532a9c"
+  },
+  {
+    "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+    "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+    "source": "NVIDIA Blog",
+    "description": "",
+    "pubDate": "Tue, 01 Dec 2026 10:00:47 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/1122c1d3808510d4c4784ec52811f7da/6b0e9af03d63328a880270dc_gtc-dc-geonemo-842x450/gtc-dc-geonemo-842x450_thmb.jpg?v=6cf824d9-4cc5-47da-b0de-e17dc3994587"
+  },
+  {
+    "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+    "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+    "source": "NVIDIA Blog",
+    "description": "",
+    "pubDate": "Tue, 01 Dec 2026 10:00:31 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/ce13f4a5ba881303f47f8c84298e9185/6b0e9af43d63328a880270e3_ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450_thmb.jpg?v=f8f402ac-6ab0-4285-814a-6b70a8e790fe"
+  },
+  {
+    "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+    "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+    "source": "NVIDIA Blog",
+    "description": "",
+    "pubDate": "Tue, 01 Dec 2026 10:00:26 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/e4f0b0ab3efa787753aeaa1c03e3e432/6b0e9af83d63328a880270ea_jarmoluk-laboratory-2815641-1-842x450/jarmoluk-laboratory-2815641-1-842x450_thmb.jpg?v=8d87a34b-f759-4a3c-b27e-112610b4154b"
+  },
+  {
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Mon, 30 Nov 2026 22:15:02 GMT",
+    "image": ""
+  },
+  {
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Mon, 30 Nov 2026 15:10:01 GMT",
+    "image": ""
+  },
+  {
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "link": "https://huggingface.co/blog/nvidia/autofa",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Mon, 30 Nov 2026 13:56:10 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[Netomi unlocks the agentic web for the enterprise]]>",
+    "link": "https://openai.com/business/customer-stories/netomi-2026",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[People must remain in control of the future]]>",
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[Smart Biz iT builds a cyber coach for small businesses with dots]]>",
+    "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
     "image": ""
   },
   {
@@ -104,46 +184,6 @@
     "image": ""
   },
   {
-    "title": "<![CDATA[Searching for distant planets with Astra]]>",
-    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Tue, 24 Nov 2026 11:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[How Intentful uses dots to make more time for growth]]>",
-    "link": "https://openai.com/business/customer-stories/intentful-dots",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[How iFood scales coding agents across 15,000 repositories]]>",
-    "link": "https://openai.com/business/customer-stories/ifood",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Clay helps sales teams win with Codex and ChatGPT]]>",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-    "link": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Mon, 23 Nov 2026 17:00:08 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202611/bc89bebfe8b03ffab773ba004ddb5842/6b04714c3d6332f07ccc903f_nvidia-holiday26-gfn-nv-blog-preview-1280x680-1-842x450/nvidia-holiday26-gfn-nv-blog-preview-1280x680-1-842x450_thmb.jpg?v=16e9ca88-6ca3-4796-8c5a-89dc386e2045"
-  },
-  {
     "title": "Finding faster quantum algorithms with agents and formal verification",
     "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
     "source": "Google DeepMind",
@@ -152,51 +192,11 @@
     "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo"
   },
   {
-    "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
-    "link": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Mon, 23 Nov 2026 13:55:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "NVIDIA Announces Upcoming Event for Financial Community",
-    "link": "https://nvidianews.nvidia.com/news/nvidia-announces-upcoming-event-for-financial-community-6929322",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Thu, 19 Nov 2026 22:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-    "link": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Thu, 19 Nov 2026 20:00:15 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202611/a6297761eae528f1a18e87707b33e918/6aff58ca3d63323c3f3a4de8_nvidia-microsoft-842x450/nvidia-microsoft-842x450_thmb.jpg?v=be49bde6-39b2-4035-bd54-25b3ee2894a7"
-  },
-  {
     "title": "Introducing Gemini 4 Neon",
     "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
     "source": "Google DeepMind",
     "description": "",
     "pubDate": "Wed, 18 Nov 2026 21:35:43 +0000",
-    "image": ""
-  },
-  {
-    "title": "Genie 4 is now available",
-    "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-    "source": "Google DeepMind",
-    "description": "",
-    "pubDate": "Wed, 18 Nov 2026 18:13:42 +0000",
-    "image": ""
-  },
-  {
-    "title": "Introducing Gemini 4 Hydrogen",
-    "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-    "source": "Google DeepMind",
-    "description": "",
-    "pubDate": "Thu, 12 Nov 2026 18:00:50 +0000",
     "image": ""
   }
 ]
