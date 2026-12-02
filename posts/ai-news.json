@@ -1,27 +1,131 @@
 [
   {
-    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-    "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+    "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
     "source": "NVIDIA Blog",
     "description": "",
-    "pubDate": "Tue, 01 Dec 2026 18:00:22 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202612/bf218fbfbc5a027c5360173485b48409/6b0f0b733d6332b54edec46c_logo-lockup-press-aws-1920x1080-1-842x450/logo-lockup-press-aws-1920x1080-1-842x450_thmb.jpg?v=625d39b8-a769-4da9-a01b-e97dfaed279e"
+    "pubDate": "Wed, 02 Dec 2026 21:58:18 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/953649655639f280fd2daa7abfeb10d6/6b10949d3d6332444187f903_GilBuck_featured_16x9_wide.jpg-842x450/GilBuck_featured_16x9_wide.jpg-842x450_thmb.jpg?v=a02187bd-30f7-4ebc-bed3-92aa6d4c704b"
   },
   {
-    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise &#8216;exhaust&#8217;",
-    "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "title": "Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Congress to &#8216;prevent a catastrophe for humanity&#8217;",
+    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Tue, 01 Dec 2026 17:45:00 +0000",
+    "pubDate": "Wed, 02 Dec 2026 20:46:53 +0000",
     "image": ""
   },
   {
-    "title": "US judge admonishes lawyer who &#8216;almost entirely depended&#8217; on real-time AI use in court",
-    "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+    "title": "<![CDATA[The demand for frontier intelligence]]>",
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Wed, 02 Dec 2026 20:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+    "link": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+    "source": "NVIDIA Blog",
+    "description": "",
+    "pubDate": "Wed, 02 Dec 2026 19:50:00 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/3bbf4ab47ec749ff5a24ede22dc85c2f/6b10769a3d6332b22af64548_DAN16090-842x450/DAN16090-842x450_thmb.jpg?v=2e69fc26-b6fa-4f91-bba0-08b3b878be3a"
+  },
+  {
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Tue, 01 Dec 2026 17:15:52 +0000",
+    "pubDate": "Wed, 02 Dec 2026 19:29:16 +0000",
     "image": ""
+  },
+  {
+    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Wed, 02 Dec 2026 17:02:00 +0000",
+    "image": ""
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+    "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Wed, 02 Dec 2026 16:55:23 +0000",
+    "image": ""
+  },
+  {
+    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
+    "image": ""
+  },
+  {
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Wed, 02 Dec 2026 15:59:23 GMT",
+    "image": ""
+  },
+  {
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Wed, 02 Dec 2026 15:06:47 GMT",
+    "image": ""
+  },
+  {
+    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+    "source": "NVIDIA Blog",
+    "description": "",
+    "pubDate": "Wed, 02 Dec 2026 01:19:00 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/fc66c39c632a9bfaef79f2fe997210db/6b0f72273d6332aa62b871a6_GTC-DC-Lebaredian-1-1-842x450/GTC-DC-Lebaredian-1-1-842x450_thmb.jpg?v=b96da8e4-e622-4eff-8021-3d545afc050a"
+  },
+  {
+    "title": "<![CDATA[OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots]]>",
+    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Wed, 02 Dec 2026 01:05:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[Bringing dots to more people in ChatGPT]]>",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "link": "https://huggingface.co/blog/voice-code-bench",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+    "source": "NVIDIA Blog",
+    "description": "",
+    "pubDate": "Tue, 01 Dec 2026 23:13:57 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/accc0f4c9fca7870ca37e8f4dab4b97e/6b0f54e43d63321b41b08339_kari-briski-spotlight-1920x1080-1-842x450/kari-briski-spotlight-1920x1080-1-842x450_thmb.jpg?v=fe5bd567-80bd-444a-9e40-99bdfde367d9"
+  },
+  {
+    "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+    "source": "NVIDIA Blog",
+    "description": "",
+    "pubDate": "Tue, 01 Dec 2026 22:23:50 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/1c890693689947ac837dab79b633fabe/6b0f49283d6332e27ef104fe_26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-842x450/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-842x450_thmb.jpg?v=97ed1bac-41d1-4ec8-a0db-c0d0409c356e"
   },
   {
     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -48,22 +152,6 @@
     "image": ""
   },
   {
-    "title": "Google expands its tools for publishers as search traffic dries up",
-    "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Tue, 01 Dec 2026 16:01:24 +0000",
-    "image": ""
-  },
-  {
-    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Tue, 01 Dec 2026 15:56:55 GMT",
-    "image": ""
-  },
-  {
     "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
     "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
     "source": "Hugging Face Blog",
@@ -72,75 +160,11 @@
     "image": ""
   },
   {
-    "title": "Huang defends China chip strategy, denies national security violations",
-    "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Tue, 01 Dec 2026 15:10:22 +0000",
-    "image": ""
-  },
-  {
-    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-    "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
-    "image": ""
-  },
-  {
-    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-    "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Tue, 01 Dec 2026 10:00:52 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202612/e1193c8c77964fd21c5f23a9d031dc89/6b0e9aeb3d63328a880270d5_telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307-842x450/telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307-842x450_thmb.jpg?v=f94cb3d6-d176-4196-a924-b85619532a9c"
-  },
-  {
-    "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-    "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Tue, 01 Dec 2026 10:00:47 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202612/1122c1d3808510d4c4784ec52811f7da/6b0e9af03d63328a880270dc_gtc-dc-geonemo-842x450/gtc-dc-geonemo-842x450_thmb.jpg?v=6cf824d9-4cc5-47da-b0de-e17dc3994587"
-  },
-  {
-    "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-    "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Tue, 01 Dec 2026 10:00:31 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202612/ce13f4a5ba881303f47f8c84298e9185/6b0e9af43d63328a880270e3_ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450_thmb.jpg?v=f8f402ac-6ab0-4285-814a-6b70a8e790fe"
-  },
-  {
-    "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-    "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Tue, 01 Dec 2026 10:00:26 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202612/e4f0b0ab3efa787753aeaa1c03e3e432/6b0e9af83d63328a880270ea_jarmoluk-laboratory-2815641-1-842x450/jarmoluk-laboratory-2815641-1-842x450_thmb.jpg?v=8d87a34b-f759-4a3c-b27e-112610b4154b"
-  },
-  {
     "title": "State of Open Source on Hugging Face: Fall 2026",
     "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
     "source": "Hugging Face Blog",
     "description": "",
     "pubDate": "Mon, 30 Nov 2026 22:15:02 GMT",
-    "image": ""
-  },
-  {
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Mon, 30 Nov 2026 15:10:01 GMT",
-    "image": ""
-  },
-  {
-    "title": "AutoFA: Towards Targeted AI Improvement",
-    "link": "https://huggingface.co/blog/nvidia/autofa",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Mon, 30 Nov 2026 13:56:10 GMT",
     "image": ""
   },
   {
@@ -152,36 +176,12 @@
     "image": ""
   },
   {
-    "title": "<![CDATA[People must remain in control of the future]]>",
-    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Smart Biz iT builds a cyber coach for small businesses with dots]]>",
-    "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
     "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
     "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
     "source": "Google DeepMind",
     "description": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
     "pubDate": "Tue, 24 Nov 2026 13:07:53 +0000",
     "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo"
-  },
-  {
-    "title": "<![CDATA[GPT-6 models demonstrate intrinsic protein-design capabilities]]>",
-    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Tue, 24 Nov 2026 13:00:00 GMT",
-    "image": ""
   },
   {
     "title": "Finding faster quantum algorithms with agents and formal verification",
