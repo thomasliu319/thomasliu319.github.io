@@ -1,19 +1,131 @@
 [
   {
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Fri, 04 Dec 2026 00:35:52 +0000",
+    "image": ""
+  },
+  {
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Fri, 04 Dec 2026 00:14:12 +0000",
+    "image": ""
+  },
+  {
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "link": "https://huggingface.co/blog/qwen4",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "source": "NVIDIA Blog",
+    "description": "",
+    "pubDate": "Thu, 03 Dec 2026 23:53:06 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/8b2abb91d7405ef8d0716ce76eb29b41/6b1200ec3d6332349c300c3f_GTC_DC_Gilad_Shainer_1-842x450/GTC_DC_Gilad_Shainer_1-842x450_thmb.jpg?v=1ad4282e-7215-4c13-a472-de5ebe3b19af"
+  },
+  {
+    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "link": "https://blogs.nvidia.com/blog/grid-data-centers/",
+    "source": "NVIDIA Blog",
+    "description": "",
+    "pubDate": "Thu, 03 Dec 2026 23:41:53 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/3434dffdcd0f8bba75e80ee0caa31447/6b11fe5d3d633228d2ade525_26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-842x450/26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-842x450_thmb.jpg?v=6381a3cb-0ac8-4660-b10a-f17b536f36ac"
+  },
+  {
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Thu, 03 Dec 2026 22:22:38 +0000",
+    "image": ""
+  },
+  {
+    "title": "The most important indicator in AI hasn&#8217;t turned red yet",
+    "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Thu, 03 Dec 2026 19:59:55 +0000",
+    "image": ""
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Thu, 03 Dec 2026 19:52:11 +0000",
+    "image": ""
+  },
+  {
+    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+    "source": "NVIDIA Blog",
+    "description": "",
+    "pubDate": "Thu, 03 Dec 2026 17:43:50 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/cb4e829406f54ea3a66e7e736d8a2312/6b11aa6f3d633296e3b0f1e9_Stanwyck-Quantum_1920x1080-842x450/Stanwyck-Quantum_1920x1080-842x450_thmb.jpg?v=050fc54b-d0b1-4c91-b301-2bf8a96a1d6f"
+  },
+  {
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+    "source": "NVIDIA Blog",
+    "description": "",
+    "pubDate": "Thu, 03 Dec 2026 16:00:33 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/45114b30abf841cfe9acd7b221a90d20/6b1192793d633222cea968db_Virtual-Nursing-21-842x450/Virtual-Nursing-21-842x450_thmb.jpg?v=10a00aa0-58db-4255-ba05-b7d013417b98"
+  },
+  {
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "link": "https://huggingface.co/blog/allenai/molmo3",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Thu, 03 Dec 2026 15:55:32 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[Intuit and OpenAI build NightFalcon to secure complex workflows]]>",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Thu, 03 Dec 2026 14:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[How we measure alignment]]>",
+    "link": "https://openai.com/index/how-we-measure-alignment",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Thu, 03 Dec 2026 12:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[Pillsbury is rethinking access to its collective legal knowledge]]>",
+    "link": "https://openai.com/business/customer-stories/pillsbury",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Thu, 03 Dec 2026 05:01:31 GMT",
+    "image": ""
+  },
+  {
     "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
     "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
     "source": "NVIDIA Blog",
     "description": "",
     "pubDate": "Wed, 02 Dec 2026 21:58:18 GMT",
     "image": "https://iprsoftwaremedia.com/219/files/202612/953649655639f280fd2daa7abfeb10d6/6b10949d3d6332444187f903_GilBuck_featured_16x9_wide.jpg-842x450/GilBuck_featured_16x9_wide.jpg-842x450_thmb.jpg?v=a02187bd-30f7-4ebc-bed3-92aa6d4c704b"
-  },
-  {
-    "title": "Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Congress to &#8216;prevent a catastrophe for humanity&#8217;",
-    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Wed, 02 Dec 2026 20:46:53 +0000",
-    "image": ""
   },
   {
     "title": "<![CDATA[The demand for frontier intelligence]]>",
@@ -24,51 +136,11 @@
     "image": ""
   },
   {
-    "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
-    "link": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
-    "source": "NVIDIA Blog",
+    "title": "<![CDATA[How Leave a Nest’s CIO caught an outdated slide with his dot]]>",
+    "link": "https://openai.com/business/customer-stories/leave-a-nest",
+    "source": "OpenAI Blog",
     "description": "",
-    "pubDate": "Wed, 02 Dec 2026 19:50:00 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202612/3bbf4ab47ec749ff5a24ede22dc85c2f/6b10769a3d6332b22af64548_DAN16090-842x450/DAN16090-842x450_thmb.jpg?v=2e69fc26-b6fa-4f91-bba0-08b3b878be3a"
-  },
-  {
-    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Wed, 02 Dec 2026 19:29:16 +0000",
-    "image": ""
-  },
-  {
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Wed, 02 Dec 2026 17:02:00 +0000",
-    "image": ""
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-    "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Wed, 02 Dec 2026 16:55:23 +0000",
-    "image": ""
-  },
-  {
-    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
-    "image": ""
-  },
-  {
-    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "link": "https://huggingface.co/blog/allenai/molmoweb2",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Wed, 02 Dec 2026 15:59:23 GMT",
+    "pubDate": "Wed, 02 Dec 2026 20:00:00 GMT",
     "image": ""
   },
   {
@@ -80,52 +152,12 @@
     "image": ""
   },
   {
-    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Wed, 02 Dec 2026 01:19:00 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202612/fc66c39c632a9bfaef79f2fe997210db/6b0f72273d6332aa62b871a6_GTC-DC-Lebaredian-1-1-842x450/GTC-DC-Lebaredian-1-1-842x450_thmb.jpg?v=b96da8e4-e622-4eff-8021-3d545afc050a"
-  },
-  {
-    "title": "<![CDATA[OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots]]>",
-    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Wed, 02 Dec 2026 01:05:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Bringing dots to more people in ChatGPT]]>",
-    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Wed, 02 Dec 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
     "title": "Voice Code Bench joins the Open ASR Leaderboard",
     "link": "https://huggingface.co/blog/voice-code-bench",
     "source": "Hugging Face Blog",
     "description": "",
     "pubDate": "Wed, 02 Dec 2026 00:00:00 GMT",
     "image": ""
-  },
-  {
-    "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Tue, 01 Dec 2026 23:13:57 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202612/accc0f4c9fca7870ca37e8f4dab4b97e/6b0f54e43d63321b41b08339_kari-briski-spotlight-1920x1080-1-842x450/kari-briski-spotlight-1920x1080-1-842x450_thmb.jpg?v=fe5bd567-80bd-444a-9e40-99bdfde367d9"
-  },
-  {
-    "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Tue, 01 Dec 2026 22:23:50 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202612/1c890693689947ac837dab79b633fabe/6b0f49283d6332e27ef104fe_26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-842x450/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-842x450_thmb.jpg?v=97ed1bac-41d1-4ec8-a0db-c0d0409c356e"
   },
   {
     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -142,38 +174,6 @@
     "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
     "pubDate": "Tue, 01 Dec 2026 16:58:29 +0000",
     "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo"
-  },
-  {
-    "title": "<![CDATA[OpenAI and AWS expand partnership at re:Invent]]>",
-    "link": "https://openai.com/index/openai-aws-reinvent-2026",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Tue, 01 Dec 2026 16:30:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Tue, 01 Dec 2026 15:50:26 GMT",
-    "image": ""
-  },
-  {
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Mon, 30 Nov 2026 22:15:02 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Netomi unlocks the agentic web for the enterprise]]>",
-    "link": "https://openai.com/business/customer-stories/netomi-2026",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
-    "image": ""
   },
   {
     "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
