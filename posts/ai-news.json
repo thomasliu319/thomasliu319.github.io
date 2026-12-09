@@ -1,10 +1,90 @@
 [
   {
-    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-    "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else&#8217;s, too",
+    "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
+    "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+    "image": ""
+  },
+  {
+    "title": "Reflection Robotics&#8217; new model aims to one-shot electronics manufacturing",
+    "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Wed, 09 Dec 2026 12:00:00 +0000",
+    "image": ""
+  },
+  {
+    "title": "Elon Musk&#8217;s Tesla-SpaceX mega-merger was never going to add up",
+    "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Tue, 08 Dec 2026 23:54:44 +0000",
+    "image": ""
+  },
+  {
+    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Tue, 08 Dec 2026 23:06:51 +0000",
+    "image": ""
+  },
+  {
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Tue, 08 Dec 2026 20:32:13 +0000",
+    "image": ""
+  },
+  {
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "link": "https://huggingface.co/blog/allenai/specter3",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Tue, 08 Dec 2026 20:06:21 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[Scaling a coordinated response to critical vulnerabilities]]>",
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Tue, 08 Dec 2026 18:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+    "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+    "source": "NVIDIA Blog",
+    "description": "",
+    "pubDate": "Tue, 08 Dec 2026 16:12:03 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/f22ba06ff93f5066b1cd4fa034603f4a/6b182c6e3d6332a053265356_logo-lockup-social-perplexity-press-1920x1080-6050229-r2-842x450/logo-lockup-social-perplexity-press-1920x1080-6050229-r2-842x450_thmb.jpg?v=935262e7-959a-421c-a618-7703508ae10b"
+  },
+  {
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "source": "Google DeepMind",
+    "description": "",
+    "pubDate": "Tue, 08 Dec 2026 14:20:38 +0000",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[Perplexity builds and secures AI search with Codex and Daybreak]]>",
+    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[Millennium expands access to OpenAI models and expertise]]>",
+    "link": "https://openai.com/index/millennium-expands-openai-access",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Tue, 08 Dec 2026 05:00:00 GMT",
     "image": ""
   },
   {
@@ -13,14 +93,6 @@
     "source": "Hugging Face Blog",
     "description": "",
     "pubDate": "Tue, 08 Dec 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "Instinct and DoorDash team up for agent-led deliveries",
-    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Mon, 07 Dec 2026 23:21:34 +0000",
     "image": ""
   },
   {
@@ -38,30 +110,6 @@
     "description": "",
     "pubDate": "Mon, 07 Dec 2026 22:09:17 GMT",
     "image": "https://iprsoftwaremedia.com/219/files/202612/88a818bdf1af1f2a72b6c8b44bea537a/6b172ec53d63329d161c6749_agentic-ai-social-neurips-corp-blog-1920x1080-6014689/agentic-ai-social-neurips-corp-blog-1920x1080-6014689_thmb.jpg?v=9902b8fc-5b47-4cdc-b170-1f39d4f3b18b"
-  },
-  {
-    "title": "Nvidia&#8217;s secret deal with Beijing regulators helped Chinese AI labs catch up",
-    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Mon, 07 Dec 2026 21:23:35 +0000",
-    "image": ""
-  },
-  {
-    "title": "Suno wants to redefine what counts as AI-generated music with new label",
-    "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Mon, 07 Dec 2026 20:00:00 +0000",
-    "image": ""
-  },
-  {
-    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-    "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Mon, 07 Dec 2026 15:47:33 +0000",
-    "image": ""
   },
   {
     "title": "Harness Adapters for All, Now!",
@@ -96,14 +144,6 @@
     "image": ""
   },
   {
-    "title": "<![CDATA[Sierra completes 3 months of work in 2 days with Codex]]>",
-    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
     "link": "https://huggingface.co/blog/qwen4",
     "source": "Hugging Face Blog",
@@ -126,38 +166,6 @@
     "description": "",
     "pubDate": "Thu, 03 Dec 2026 23:41:53 GMT",
     "image": "https://iprsoftwaremedia.com/219/files/202612/3434dffdcd0f8bba75e80ee0caa31447/6b11fe5d3d633228d2ade525_26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-842x450/26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-842x450_thmb.jpg?v=6381a3cb-0ac8-4660-b10a-f17b536f36ac"
-  },
-  {
-    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Thu, 03 Dec 2026 17:43:50 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202612/cb4e829406f54ea3a66e7e736d8a2312/6b11aa6f3d633296e3b0f1e9_Stanwyck-Quantum_1920x1080-842x450/Stanwyck-Quantum_1920x1080-842x450_thmb.jpg?v=050fc54b-d0b1-4c91-b301-2bf8a96a1d6f"
-  },
-  {
-    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-    "link": "https://huggingface.co/blog/allenai/molmo3",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Thu, 03 Dec 2026 15:55:32 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Intuit and OpenAI build NightFalcon to secure complex workflows]]>",
-    "link": "https://openai.com/business/customer-stories/intuit",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Thu, 03 Dec 2026 14:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[How we measure alignment]]>",
-    "link": "https://openai.com/index/how-we-measure-alignment",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Thu, 03 Dec 2026 12:00:00 GMT",
-    "image": ""
   },
   {
     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -190,13 +198,5 @@
     "description": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
     "pubDate": "Mon, 23 Nov 2026 16:59:40 +0000",
     "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo"
-  },
-  {
-    "title": "Introducing Gemini 4 Neon",
-    "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-    "source": "Google DeepMind",
-    "description": "",
-    "pubDate": "Wed, 18 Nov 2026 21:35:43 +0000",
-    "image": ""
   }
 ]
