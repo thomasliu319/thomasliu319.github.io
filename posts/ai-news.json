@@ -1,58 +1,130 @@
 [
   {
-    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else&#8217;s, too",
-    "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+    "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+    "pubDate": "Thu, 10 Dec 2026 15:20:13 +0000",
     "image": ""
   },
   {
-    "title": "Reflection Robotics&#8217; new model aims to one-shot electronics manufacturing",
-    "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Wed, 09 Dec 2026 12:00:00 +0000",
-    "image": ""
-  },
-  {
-    "title": "Elon Musk&#8217;s Tesla-SpaceX mega-merger was never going to add up",
-    "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Tue, 08 Dec 2026 23:54:44 +0000",
-    "image": ""
-  },
-  {
-    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Tue, 08 Dec 2026 23:06:51 +0000",
-    "image": ""
-  },
-  {
-    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-    "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Tue, 08 Dec 2026 20:32:13 +0000",
-    "image": ""
-  },
-  {
-    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-    "link": "https://huggingface.co/blog/allenai/specter3",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
     "source": "Hugging Face Blog",
     "description": "",
-    "pubDate": "Tue, 08 Dec 2026 20:06:21 GMT",
+    "pubDate": "Thu, 10 Dec 2026 15:05:52 GMT",
     "image": ""
   },
   {
-    "title": "<![CDATA[Scaling a coordinated response to critical vulnerabilities]]>",
-    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "title": "<![CDATA[Investing in San Francisco]]>",
+    "link": "https://openai.com/index/investing-in-san-francisco-housing",
     "source": "OpenAI Blog",
     "description": "",
-    "pubDate": "Tue, 08 Dec 2026 18:00:00 GMT",
+    "pubDate": "Thu, 10 Dec 2026 15:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+    "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Thu, 10 Dec 2026 14:58:02 +0000",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[Honoring human rights defenders]]>",
+    "link": "https://openai.com/index/honoring-human-rights-defenders",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Thu, 10 Dec 2026 14:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "source": "Google DeepMind",
+    "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+    "pubDate": "Thu, 10 Dec 2026 13:59:25 +0000",
+    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo"
+  },
+  {
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
+    "image": ""
+  },
+  {
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Thu, 10 Dec 2026 09:18:08 GMT",
+    "image": ""
+  },
+  {
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Thu, 10 Dec 2026 02:00:00 +0000",
+    "image": ""
+  },
+  {
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Thu, 10 Dec 2026 00:38:14 +0000",
+    "image": ""
+  },
+  {
+    "title": "Phonon TTS now speaks 15 languages",
+    "link": "https://huggingface.co/blog/phonon-15-languages",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Thu, 10 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Thu, 10 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Wed, 09 Dec 2026 19:14:53 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm]]>",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Wed, 09 Dec 2026 18:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[How Mazda and OpenAI are rethinking automotive design with Astra]]>",
+    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Wed, 09 Dec 2026 16:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[How much water and electricity does AI use?]]>",
+    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Wed, 09 Dec 2026 09:00:00 GMT",
     "image": ""
   },
   {
@@ -72,30 +144,6 @@
     "image": ""
   },
   {
-    "title": "<![CDATA[Perplexity builds and secures AI search with Codex and Daybreak]]>",
-    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Millennium expands access to OpenAI models and expertise]]>",
-    "link": "https://openai.com/index/millennium-expands-openai-access",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Tue, 08 Dec 2026 05:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "Post-quantum SSH on the Hub",
-    "link": "https://huggingface.co/blog/ssh-post-quantum",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Tue, 08 Dec 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
     "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
     "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
     "source": "NVIDIA Blog",
@@ -110,46 +158,6 @@
     "description": "",
     "pubDate": "Mon, 07 Dec 2026 22:09:17 GMT",
     "image": "https://iprsoftwaremedia.com/219/files/202612/88a818bdf1af1f2a72b6c8b44bea537a/6b172ec53d63329d161c6749_agentic-ai-social-neurips-corp-blog-1920x1080-6014689/agentic-ai-social-neurips-corp-blog-1920x1080-6014689_thmb.jpg?v=9902b8fc-5b47-4cdc-b170-1f39d4f3b18b"
-  },
-  {
-    "title": "Harness Adapters for All, Now!",
-    "link": "https://huggingface.co/blog/harness-adapters-for-all",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Mon, 07 Dec 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Joint statement from OpenAI and Anthropic on recent advances in cryptography]]>",
-    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Sat, 05 Dec 2026 09:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Expanding AI access for California’s public servants]]>",
-    "link": "https://openai.com/index/expanding-ai-access-california-government",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Fri, 04 Dec 2026 16:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "Ash: a leading Physical AI model built for the edge",
-    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Fri, 04 Dec 2026 15:30:06 GMT",
-    "image": ""
-  },
-  {
-    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-    "link": "https://huggingface.co/blog/qwen4",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
-    "image": ""
   },
   {
     "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
@@ -190,13 +198,5 @@
     "description": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
     "pubDate": "Tue, 24 Nov 2026 13:07:53 +0000",
     "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo"
-  },
-  {
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "source": "Google DeepMind",
-    "description": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-    "pubDate": "Mon, 23 Nov 2026 16:59:40 +0000",
-    "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo"
   }
 ]
