@@ -1,10 +1,90 @@
 [
   {
-    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-    "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Thu, 10 Dec 2026 15:20:13 +0000",
+    "pubDate": "Fri, 11 Dec 2026 16:10:27 +0000",
+    "image": ""
+  },
+  {
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Fri, 11 Dec 2026 16:05:06 +0000",
+    "image": ""
+  },
+  {
+    "title": "Jensen Huang had another bad day in Congress",
+    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Fri, 11 Dec 2026 15:59:27 +0000",
+    "image": ""
+  },
+  {
+    "title": "Easing power grid congestion",
+    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "source": "Google DeepMind",
+    "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "pubDate": "Fri, 11 Dec 2026 14:59:34 +0000",
+    "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo"
+  },
+  {
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Fri, 11 Dec 2026 07:41:20 +0000",
+    "image": ""
+  },
+  {
+    "title": "Nvidia&#8217;s stock gives back its Huang bump entirely",
+    "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Fri, 11 Dec 2026 00:55:42 +0000",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[How Mozilla used GPT-6 Cyber to find 146 Firefox bugs]]>",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "link": "https://huggingface.co/blog/training-swarms-part-2",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "link": "https://huggingface.co/blog/hf-s3ream",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "The Open Data Behind Nemotron Models",
+    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Thu, 10 Dec 2026 19:15:09 GMT",
+    "image": ""
+  },
+  {
+    "title": "Accurate, robust transcription for real-world audio",
+    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "source": "Google DeepMind",
+    "description": "",
+    "pubDate": "Thu, 10 Dec 2026 17:06:40 +0000",
     "image": ""
   },
   {
@@ -24,14 +104,6 @@
     "image": ""
   },
   {
-    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-    "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Thu, 10 Dec 2026 14:58:02 +0000",
-    "image": ""
-  },
-  {
     "title": "<![CDATA[Honoring human rights defenders]]>",
     "link": "https://openai.com/index/honoring-human-rights-defenders",
     "source": "OpenAI Blog",
@@ -48,11 +120,11 @@
     "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo"
   },
   {
-    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-    "source": "TechCrunch AI",
+    "title": "<![CDATA[Additional privacy information for Australian users]]>",
+    "link": "https://openai.com/policies/au-privacy-information",
+    "source": "OpenAI Blog",
     "description": "",
-    "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
+    "pubDate": "Thu, 10 Dec 2026 12:00:00 GMT",
     "image": ""
   },
   {
@@ -64,67 +136,11 @@
     "image": ""
   },
   {
-    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-    "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Thu, 10 Dec 2026 02:00:00 +0000",
-    "image": ""
-  },
-  {
-    "title": "Nvidia just issued a slew of new warnings about problems with its business",
-    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Thu, 10 Dec 2026 00:38:14 +0000",
-    "image": ""
-  },
-  {
-    "title": "Phonon TTS now speaks 15 languages",
-    "link": "https://huggingface.co/blog/phonon-15-languages",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Thu, 10 Dec 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-    "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Thu, 10 Dec 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-    "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Wed, 09 Dec 2026 19:14:53 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm]]>",
-    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "title": "<![CDATA[Reconstructing molecular structures with AI]]>",
+    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
     "source": "OpenAI Blog",
     "description": "",
-    "pubDate": "Wed, 09 Dec 2026 18:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[How Mazda and OpenAI are rethinking automotive design with Astra]]>",
-    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Wed, 09 Dec 2026 16:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[How much water and electricity does AI use?]]>",
-    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Wed, 09 Dec 2026 09:00:00 GMT",
+    "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
     "image": ""
   },
   {
@@ -182,21 +198,5 @@
     "description": "",
     "pubDate": "Tue, 01 Dec 2026 17:01:46 +0000",
     "image": ""
-  },
-  {
-    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "source": "Google DeepMind",
-    "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-    "pubDate": "Tue, 01 Dec 2026 16:58:29 +0000",
-    "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo"
-  },
-  {
-    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-    "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-    "source": "Google DeepMind",
-    "description": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-    "pubDate": "Tue, 24 Nov 2026 13:07:53 +0000",
-    "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo"
   }
 ]
