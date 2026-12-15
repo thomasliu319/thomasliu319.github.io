@@ -1,51 +1,147 @@
 [
   {
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Sun, 13 Dec 2026 21:51:05 +0000",
+    "pubDate": "Tue, 15 Dec 2026 20:49:47 +0000",
     "image": ""
   },
   {
-    "title": "Claude users’ biggest request is AI safety",
-    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "title": "Will a cuter robot get physical AI into homes faster?",
+    "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Sun, 13 Dec 2026 19:33:17 +0000",
+    "pubDate": "Tue, 15 Dec 2026 20:28:45 +0000",
     "image": ""
   },
   {
-    "title": "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
-    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "title": "AI agents are running into a busywork problem",
+    "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Sun, 13 Dec 2026 16:00:00 +0000",
+    "pubDate": "Tue, 15 Dec 2026 19:48:51 +0000",
     "image": ""
   },
   {
-    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-    "source": "TechCrunch AI",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "source": "Google DeepMind",
     "description": "",
-    "pubDate": "Sun, 13 Dec 2026 15:00:00 +0000",
+    "pubDate": "Tue, 15 Dec 2026 18:01:30 +0000",
     "image": ""
   },
   {
-    "title": "Google may have paused its work with data labeling startup Mercor",
-    "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "source": "TechCrunch AI",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "source": "Hugging Face Blog",
     "description": "",
-    "pubDate": "Sat, 12 Dec 2026 20:50:56 +0000",
+    "pubDate": "Tue, 15 Dec 2026 18:00:53 GMT",
     "image": ""
   },
   {
-    "title": "<![CDATA[Introducing GPT‑6.3 Astra]]>",
-    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "title": "<![CDATA[The judgement bubble]]>",
+    "link": "https://openai.com/index/the-judgement-bubble",
     "source": "OpenAI Blog",
     "description": "",
-    "pubDate": "Fri, 11 Dec 2026 19:00:00 GMT",
+    "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
     "image": ""
+  },
+  {
+    "title": "<![CDATA[Dynamic Weird Machine Programming]]>",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "source": "Google DeepMind",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 17:53:30 +0000",
+    "image": ""
+  },
+  {
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 15:47:52 GMT",
+    "image": ""
+  },
+  {
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 15:13:08 GMT",
+    "image": ""
+  },
+  {
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 15:11:14 +0000",
+    "image": ""
+  },
+  {
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[How Meesho lets AI clear low-risk pull requests]]>",
+    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[AI use is accelerating. So is the gap between companies.]]>",
+    "link": "https://openai.com/index/enterprise-ai-in-2027",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 06:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "link": "https://huggingface.co/blog/diffusersjs",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "link": "https://huggingface.co/blog/phonon-small",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”]]>",
+    "link": "https://openai.com/index/norad-tracks-santa-2026",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Mon, 14 Dec 2026 20:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+    "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "source": "NVIDIA Blog",
+    "description": "",
+    "pubDate": "Mon, 14 Dec 2026 17:00:57 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/6071297c53b920f3c0de6b40e3560801/6b2021343d633287bd5ea708_agentic-ai-corp-blog-custom-super-intelligence-1920x1080-6034700/agentic-ai-corp-blog-custom-super-intelligence-1920x1080-6034700_thmb.jpg?v=5d3ba779-302f-4103-b14c-afac6daa78de"
   },
   {
     "title": "Easing power grid congestion",
@@ -56,67 +152,11 @@
     "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo"
   },
   {
-    "title": "<![CDATA[How Mozilla used GPT-6 Cyber to find 146 Firefox bugs]]>",
-    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-    "link": "https://huggingface.co/blog/training-swarms-part-2",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "link": "https://huggingface.co/blog/hf-s3ream",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "The Open Data Behind Nemotron Models",
-    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Thu, 10 Dec 2026 19:15:09 GMT",
-    "image": ""
-  },
-  {
     "title": "Accurate, robust transcription for real-world audio",
     "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
     "source": "Google DeepMind",
     "description": "",
     "pubDate": "Thu, 10 Dec 2026 17:06:40 +0000",
-    "image": ""
-  },
-  {
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Thu, 10 Dec 2026 15:05:52 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Investing in San Francisco]]>",
-    "link": "https://openai.com/index/investing-in-san-francisco-housing",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Thu, 10 Dec 2026 15:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Honoring human rights defenders]]>",
-    "link": "https://openai.com/index/honoring-human-rights-defenders",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Thu, 10 Dec 2026 14:00:00 GMT",
     "image": ""
   },
   {
@@ -128,36 +168,12 @@
     "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo"
   },
   {
-    "title": "<![CDATA[Additional privacy information for Australian users]]>",
-    "link": "https://openai.com/policies/au-privacy-information",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Thu, 10 Dec 2026 12:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Thu, 10 Dec 2026 09:18:08 GMT",
-    "image": ""
-  },
-  {
     "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
     "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
     "source": "NVIDIA Blog",
     "description": "",
     "pubDate": "Tue, 08 Dec 2026 16:12:03 GMT",
     "image": "https://iprsoftwaremedia.com/219/files/202612/f22ba06ff93f5066b1cd4fa034603f4a/6b182c6e3d6332a053265356_logo-lockup-social-perplexity-press-1920x1080-6050229-r2-842x450/logo-lockup-social-perplexity-press-1920x1080-6050229-r2-842x450_thmb.jpg?v=935262e7-959a-421c-a618-7703508ae10b"
-  },
-  {
-    "title": "Nano Banana 3 brings precise creative control to your images",
-    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "source": "Google DeepMind",
-    "description": "",
-    "pubDate": "Tue, 08 Dec 2026 14:20:38 +0000",
-    "image": ""
   },
   {
     "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
@@ -182,21 +198,5 @@
     "description": "",
     "pubDate": "Thu, 03 Dec 2026 23:53:06 GMT",
     "image": "https://iprsoftwaremedia.com/219/files/202612/8b2abb91d7405ef8d0716ce76eb29b41/6b1200ec3d6332349c300c3f_GTC_DC_Gilad_Shainer_1-842x450/GTC_DC_Gilad_Shainer_1-842x450_thmb.jpg?v=1ad4282e-7215-4c13-a472-de5ebe3b19af"
-  },
-  {
-    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-    "link": "https://blogs.nvidia.com/blog/grid-data-centers/",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Thu, 03 Dec 2026 23:41:53 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202612/3434dffdcd0f8bba75e80ee0caa31447/6b11fe5d3d633228d2ade525_26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-842x450/26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-842x450_thmb.jpg?v=6381a3cb-0ac8-4660-b10a-f17b536f36ac"
-  },
-  {
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "source": "Google DeepMind",
-    "description": "",
-    "pubDate": "Tue, 01 Dec 2026 17:01:46 +0000",
-    "image": ""
   }
 ]
