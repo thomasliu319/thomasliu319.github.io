@@ -1,26 +1,50 @@
 [
   {
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Wed, 16 Dec 2026 03:42:00 +0000",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[How Deutsche Telekom turns conversation into connection]]>",
+    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "source": "OpenAI Blog",
+    "description": "",
+    "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 23:48:41 +0000",
+    "image": ""
+  },
+  {
+    "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+    "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 23:35:00 +0000",
+    "image": ""
+  },
+  {
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 21:34:10 +0000",
+    "image": ""
+  },
+  {
     "title": "A new kind of cyberattack is targeting coding agents",
     "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
     "source": "TechCrunch AI",
     "description": "",
     "pubDate": "Tue, 15 Dec 2026 20:49:47 +0000",
-    "image": ""
-  },
-  {
-    "title": "Will a cuter robot get physical AI into homes faster?",
-    "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Tue, 15 Dec 2026 20:28:45 +0000",
-    "image": ""
-  },
-  {
-    "title": "AI agents are running into a busywork problem",
-    "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Tue, 15 Dec 2026 19:48:51 +0000",
     "image": ""
   },
   {
@@ -40,16 +64,16 @@
     "image": ""
   },
   {
-    "title": "<![CDATA[The judgement bubble]]>",
-    "link": "https://openai.com/index/the-judgement-bubble",
+    "title": "<![CDATA[Dynamic Weird Machine Programming]]>",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
     "source": "OpenAI Blog",
     "description": "",
     "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
     "image": ""
   },
   {
-    "title": "<![CDATA[Dynamic Weird Machine Programming]]>",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "<![CDATA[The judgement bubble]]>",
+    "link": "https://openai.com/index/the-judgement-bubble",
     "source": "OpenAI Blog",
     "description": "",
     "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
@@ -80,19 +104,11 @@
     "image": ""
   },
   {
-    "title": "Nvidia reportedly pauses AI chip shipments to China",
-    "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "source": "TechCrunch AI",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "source": "Google DeepMind",
     "description": "",
-    "pubDate": "Tue, 15 Dec 2026 15:11:14 +0000",
-    "image": ""
-  },
-  {
-    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
+    "pubDate": "Tue, 15 Dec 2026 09:55:26 +0000",
     "image": ""
   },
   {
@@ -128,14 +144,6 @@
     "image": ""
   },
   {
-    "title": "<![CDATA[OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”]]>",
-    "link": "https://openai.com/index/norad-tracks-santa-2026",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Mon, 14 Dec 2026 20:00:00 GMT",
-    "image": ""
-  },
-  {
     "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
     "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
     "source": "NVIDIA Blog",
@@ -158,14 +166,6 @@
     "description": "",
     "pubDate": "Thu, 10 Dec 2026 17:06:40 +0000",
     "image": ""
-  },
-  {
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "source": "Google DeepMind",
-    "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-    "pubDate": "Thu, 10 Dec 2026 13:59:25 +0000",
-    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo"
   },
   {
     "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
