@@ -1,50 +1,90 @@
 [
   {
-    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Wed, 16 Dec 2026 03:42:00 +0000",
+    "pubDate": "Thu, 17 Dec 2026 04:53:24 +0000",
+    "image": ""
+  },
+  {
+    "title": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
+    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Thu, 17 Dec 2026 01:09:22 +0000",
+    "image": ""
+  },
+  {
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Thu, 17 Dec 2026 00:21:58 +0000",
+    "image": ""
+  },
+  {
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Wed, 16 Dec 2026 22:01:11 +0000",
+    "image": ""
+  },
+  {
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Wed, 16 Dec 2026 20:48:54 +0000",
+    "image": ""
+  },
+  {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "source": "Google DeepMind",
+    "description": "",
+    "pubDate": "Wed, 16 Dec 2026 20:03:38 +0000",
+    "image": ""
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "source": "Google DeepMind",
+    "description": "",
+    "pubDate": "Wed, 16 Dec 2026 16:00:35 +0000",
+    "image": ""
+  },
+  {
+    "title": "Hugging Face Memo Series",
+    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Wed, 16 Dec 2026 12:20:44 GMT",
     "image": ""
   },
   {
     "title": "<![CDATA[How Deutsche Telekom turns conversation into connection]]>",
     "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "source": "OpenAI Blog",
-    "description": "",
+    "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.]]>",
     "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
     "image": ""
   },
   {
-    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Tue, 15 Dec 2026 23:48:41 +0000",
+    "title": "<![CDATA[How Brex is testing Daybreak to speed up security reviews]]>",
+    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "source": "OpenAI Blog",
+    "description": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.]]>",
+    "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
     "image": ""
   },
   {
-    "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
-    "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "source": "TechCrunch AI",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "link": "https://huggingface.co/blog/tokenizers-v1-release",
+    "source": "Hugging Face Blog",
     "description": "",
-    "pubDate": "Tue, 15 Dec 2026 23:35:00 +0000",
-    "image": ""
-  },
-  {
-    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Tue, 15 Dec 2026 21:34:10 +0000",
-    "image": ""
-  },
-  {
-    "title": "A new kind of cyberattack is targeting coding agents",
-    "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Tue, 15 Dec 2026 20:49:47 +0000",
+    "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
     "image": ""
   },
   {
@@ -67,7 +107,7 @@
     "title": "<![CDATA[Dynamic Weird Machine Programming]]>",
     "link": "https://openai.com/index/dynamic-weird-machine-programming",
     "source": "OpenAI Blog",
-    "description": "",
+    "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.]]>",
     "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
     "image": ""
   },
@@ -75,7 +115,7 @@
     "title": "<![CDATA[The judgement bubble]]>",
     "link": "https://openai.com/index/the-judgement-bubble",
     "source": "OpenAI Blog",
-    "description": "",
+    "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.]]>",
     "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
     "image": ""
   },
@@ -112,35 +152,11 @@
     "image": ""
   },
   {
-    "title": "<![CDATA[How Meesho lets AI clear low-risk pull requests]]>",
-    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
-    "image": ""
-  },
-  {
     "title": "<![CDATA[AI use is accelerating. So is the gap between companies.]]>",
     "link": "https://openai.com/index/enterprise-ai-in-2027",
     "source": "OpenAI Blog",
-    "description": "",
+    "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.]]>",
     "pubDate": "Tue, 15 Dec 2026 06:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-    "link": "https://huggingface.co/blog/diffusersjs",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Tue, 15 Dec 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-    "link": "https://huggingface.co/blog/phonon-small",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Tue, 15 Dec 2026 00:00:00 GMT",
     "image": ""
   },
   {
@@ -150,22 +166,6 @@
     "description": "",
     "pubDate": "Mon, 14 Dec 2026 17:00:57 GMT",
     "image": "https://iprsoftwaremedia.com/219/files/202612/6071297c53b920f3c0de6b40e3560801/6b2021343d633287bd5ea708_agentic-ai-corp-blog-custom-super-intelligence-1920x1080-6034700/agentic-ai-corp-blog-custom-super-intelligence-1920x1080-6034700_thmb.jpg?v=5d3ba779-302f-4103-b14c-afac6daa78de"
-  },
-  {
-    "title": "Easing power grid congestion",
-    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "source": "Google DeepMind",
-    "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-    "pubDate": "Fri, 11 Dec 2026 14:59:34 +0000",
-    "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo"
-  },
-  {
-    "title": "Accurate, robust transcription for real-world audio",
-    "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-    "source": "Google DeepMind",
-    "description": "",
-    "pubDate": "Thu, 10 Dec 2026 17:06:40 +0000",
-    "image": ""
   },
   {
     "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
