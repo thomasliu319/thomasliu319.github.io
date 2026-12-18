@@ -1,42 +1,98 @@
 [
   {
-    "title": "How Higgsfield built a fast-growing business around AI video",
-    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "source": "TechCrunch AI",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "source": "Hugging Face Blog",
     "description": "",
-    "pubDate": "Thu, 17 Dec 2026 04:53:24 +0000",
+    "pubDate": "Fri, 18 Dec 2026 05:00:13 GMT",
     "image": ""
   },
   {
-    "title": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
-    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Thu, 17 Dec 2026 01:09:22 +0000",
+    "pubDate": "Fri, 18 Dec 2026 01:32:25 +0000",
     "image": ""
   },
   {
-    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Thu, 17 Dec 2026 00:21:58 +0000",
+    "pubDate": "Fri, 18 Dec 2026 01:02:00 +0000",
     "image": ""
   },
   {
-    "title": "Google launches Titanium, its first dedicated frontier cyber model",
-    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Wed, 16 Dec 2026 22:01:11 +0000",
+    "pubDate": "Thu, 17 Dec 2026 22:16:36 +0000",
     "image": ""
   },
   {
-    "title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Wed, 16 Dec 2026 20:48:54 +0000",
+    "pubDate": "Thu, 17 Dec 2026 20:58:38 +0000",
+    "image": ""
+  },
+  {
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Thu, 17 Dec 2026 20:52:29 +0000",
+    "image": ""
+  },
+  {
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Thu, 17 Dec 2026 19:24:18 GMT",
+    "image": ""
+  },
+  {
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Thu, 17 Dec 2026 17:52:43 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[Global post-election report]]>",
+    "link": "https://openai.com/index/global-post-election-report",
+    "source": "OpenAI Blog",
+    "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.]]>",
+    "pubDate": "Thu, 17 Dec 2026 17:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[PerfectTed is making AI everyone’s advantage]]>",
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI Blog",
+    "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.]]>",
+    "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "link": "https://huggingface.co/blog/smolswarm",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
     "image": ""
   },
   {
@@ -56,14 +112,6 @@
     "image": ""
   },
   {
-    "title": "Hugging Face Memo Series",
-    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Wed, 16 Dec 2026 12:20:44 GMT",
-    "image": ""
-  },
-  {
     "title": "<![CDATA[How Deutsche Telekom turns conversation into connection]]>",
     "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "source": "OpenAI Blog",
@@ -80,35 +128,11 @@
     "image": ""
   },
   {
-    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-    "link": "https://huggingface.co/blog/tokenizers-v1-release",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
     "title": "Lyria 4: Evolving music generation into co-production",
     "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
     "source": "Google DeepMind",
     "description": "",
     "pubDate": "Tue, 15 Dec 2026 18:01:30 +0000",
-    "image": ""
-  },
-  {
-    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Tue, 15 Dec 2026 18:00:53 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Dynamic Weird Machine Programming]]>",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
-    "source": "OpenAI Blog",
-    "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.]]>",
-    "pubDate": "Tue, 15 Dec 2026 18:00:00 GMT",
     "image": ""
   },
   {
@@ -128,35 +152,11 @@
     "image": ""
   },
   {
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Tue, 15 Dec 2026 15:47:52 GMT",
-    "image": ""
-  },
-  {
-    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Tue, 15 Dec 2026 15:13:08 GMT",
-    "image": ""
-  },
-  {
     "title": "Gemini Decision 2: A frontier decision model",
     "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
     "source": "Google DeepMind",
     "description": "",
     "pubDate": "Tue, 15 Dec 2026 09:55:26 +0000",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[AI use is accelerating. So is the gap between companies.]]>",
-    "link": "https://openai.com/index/enterprise-ai-in-2027",
-    "source": "OpenAI Blog",
-    "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.]]>",
-    "pubDate": "Tue, 15 Dec 2026 06:00:00 GMT",
     "image": ""
   },
   {
