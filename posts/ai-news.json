@@ -1,90 +1,98 @@
 [
   {
-    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Mon, 21 Dec 2026 01:00:00 +0000",
+    "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
     "image": ""
   },
   {
-    "title": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
-    "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Sun, 20 Dec 2026 21:48:42 +0000",
+    "pubDate": "Mon, 21 Dec 2026 21:35:40 +0000",
     "image": ""
   },
   {
-    "title": "US Senate passes new chip export controls",
-    "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "title": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines",
+    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Sun, 20 Dec 2026 21:05:06 +0000",
+    "pubDate": "Mon, 21 Dec 2026 20:14:47 +0000",
     "image": ""
   },
   {
-    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Sun, 20 Dec 2026 17:26:34 +0000",
+    "pubDate": "Mon, 21 Dec 2026 19:30:00 +0000",
     "image": ""
   },
   {
-    "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
-    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Sun, 20 Dec 2026 16:10:00 +0000",
+    "pubDate": "Mon, 21 Dec 2026 18:13:37 +0000",
     "image": ""
   },
   {
-    "title": "<![CDATA[Staying in the loop: Measuring human oversight of agent-mediated AI research]]>",
-    "link": "https://openai.com/index/human-oversight-of-ai-research",
-    "source": "OpenAI Blog",
-    "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.]]>",
-    "pubDate": "Fri, 18 Dec 2026 11:30:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[How we built Intelligent UI in ChatGPT]]>",
-    "link": "https://openai.com/index/how-we-built-intelligent-ui",
-    "source": "OpenAI Blog",
-    "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.]]>",
-    "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Introducing GPT-Live-1.2 with full-duplex video]]>",
-    "link": "https://openai.com/index/introducing-gpt-live-1-2",
-    "source": "OpenAI Blog",
-    "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.]]>",
-    "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
     "source": "Hugging Face Blog",
     "description": "",
-    "pubDate": "Fri, 18 Dec 2026 05:00:13 GMT",
+    "pubDate": "Mon, 21 Dec 2026 18:12:39 GMT",
     "image": ""
   },
   {
-    "title": "<![CDATA[How a small wealth firm puts ChatGPT, Codex, and dots to work]]>",
-    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "source": "OpenAI Blog",
-    "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.]]>",
-    "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Mon, 21 Dec 2026 17:08:49 GMT",
     "image": ""
   },
   {
-    "title": "<![CDATA[Qodo reviews code 1.5x as fast with 50% fewer tokens]]>",
-    "link": "https://openai.com/business/customer-stories/qodo",
+    "title": "<![CDATA[Introducing OpenAI Voyager]]>",
+    "link": "https://openai.com/index/voyager",
     "source": "OpenAI Blog",
-    "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.]]>",
-    "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.]]>",
+    "pubDate": "Mon, 21 Dec 2026 14:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[GPT-Ada helps physicists make progress on decades-old problems]]>",
+    "link": "https://openai.com/index/gpt-ada-physics",
+    "source": "OpenAI Blog",
+    "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.]]>",
+    "pubDate": "Mon, 21 Dec 2026 06:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[The next generation of game development]]>",
+    "link": "https://openai.com/index/next-generation-game-development",
+    "source": "OpenAI Blog",
+    "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.]]>",
+    "pubDate": "Mon, 21 Dec 2026 05:44:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[Hebbia gets the right answer in 40% fewer steps with GPT-6.3]]>",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "source": "OpenAI Blog",
+    "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.]]>",
+    "pubDate": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak]]>",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "source": "OpenAI Blog",
+    "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.]]>",
+    "pubDate": "Mon, 21 Dec 2026 00:00:00 GMT",
     "image": ""
   },
   {
@@ -109,14 +117,6 @@
     "source": "Hugging Face Blog",
     "description": "",
     "pubDate": "Thu, 17 Dec 2026 17:52:43 GMT",
-    "image": ""
-  },
-  {
-    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
     "image": ""
   },
   {
