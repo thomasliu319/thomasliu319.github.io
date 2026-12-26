@@ -1,202 +1,202 @@
 [
   {
-    "title": "New Google commercial imagines a Declaration of Independence written with help from AI",
-    "link": "https://techcrunch.com/2026/07/04/new-google-commercial-imagines-a-declaration-of-independence-written-with-help-from-ai/",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Sat, 04 Jul 2026 20:55:25 +0000",
+    "pubDate": "Fri, 25 Dec 2026 23:25:29 +0000",
     "image": ""
   },
   {
-    "title": "Midjourney wants Hollywood studios to reveal the details of their AI usage",
-    "link": "https://techcrunch.com/2026/07/04/midjourney-wants-hollywood-studios-to-reveal-the-details-of-their-ai-usage/",
+    "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Sat, 04 Jul 2026 18:00:05 +0000",
+    "pubDate": "Thu, 24 Dec 2026 22:32:42 +0000",
     "image": ""
   },
   {
-    "title": "Alibaba reportedly bans employees from using Claude Code",
-    "link": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
+    "title": "Why tech made us feel insane this year",
+    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Sat, 04 Jul 2026 16:32:08 +0000",
+    "pubDate": "Thu, 24 Dec 2026 16:01:28 +0000",
     "image": ""
   },
   {
-    "title": "What is Mistral AI? Everything to know about the OpenAI competitor",
-    "link": "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Sat, 04 Jul 2026 15:51:32 +0000",
+    "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
     "image": ""
   },
   {
-    "title": "The only AI glossary you&#8217;ll need this year",
-    "link": "https://techcrunch.com/2026/07/03/artificial-intelligence-definition-glossary-hallucinations-guide-to-common-ai-terms/",
+    "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
     "source": "TechCrunch AI",
     "description": "",
-    "pubDate": "Fri, 03 Jul 2026 21:20:00 +0000",
+    "pubDate": "Wed, 23 Dec 2026 22:19:38 +0000",
     "image": ""
   },
   {
-    "title": "Google DeepMind and A24 announce first-of-its-kind research partnership",
-    "link": "https://deepmind.google/blog/google-deepmind-and-a24-announce-first-of-its-kind-research-partnership/",
+    "title": "<![CDATA[Animating worlds]]>",
+    "link": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI Blog",
+    "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.]]>",
+    "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[A Sonnet for Another Machine]]>",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI Blog",
+    "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.]]>",
+    "pubDate": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "<![CDATA[The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra]]>",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI Blog",
+    "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.]]>",
+    "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "Bringing real-time security oversight to AI agents",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
     "source": "Google DeepMind",
-    "description": "",
-    "pubDate": "Fri, 03 Jul 2026 14:25:43 +0000",
+    "description": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "pubDate": "Tue, 22 Dec 2026 14:02:46 +0000",
+    "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
+  },
+  {
+    "title": "<![CDATA[An update on OpenAI’s approach to safety cases]]>",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI Blog",
+    "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.]]>",
+    "pubDate": "Tue, 22 Dec 2026 12:00:00 GMT",
     "image": ""
   },
   {
-    "title": "Joyride Through July With 12 Games Coming to GeForce NOW",
-    "link": "https://blogs.nvidia.com/blog/geforce-now-thursday-july-2026-games-list/",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Thu, 02 Jul 2026 13:00:23 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202607/f38ec34046598385e3332bcd64a51247/6a4661303d6332ed559e1208_gfn-thursday-7-2-blog-2048x1024-no-copy-logo-842x450/gfn-thursday-7-2-blog-2048x1024-no-copy-logo-842x450_thmb.jpg"
+    "title": "<![CDATA[Opening an OpenAI Office in Canada]]>",
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI Blog",
+    "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.]]>",
+    "pubDate": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "image": ""
   },
   {
-    "title": "NVIDIA Unlocks AI Compute at Scale, Inviting Capital Partners to Power the AI Infrastructure Buildout",
-    "link": "https://blogs.nvidia.com/blog/nvidia-unlocks-ai-compute-at-scale-capital-partners-to-power-ai-infrastructure-buildout/",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Thu, 02 Jul 2026 03:34:48 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202607/076ef79c416b7fe34697bd4a115237b1/6a45dc8c3d633268d53ce814_nvendeavor-1-842x450/nvendeavor-1-842x450_thmb.jpg"
-  },
-  {
-    "title": "NVIDIA and Partners Build in America, for America",
-    "link": "https://blogs.nvidia.com/blog/nvidia-and-partners-build-in-america-for-america/",
-    "source": "NVIDIA Blog",
-    "description": "",
-    "pubDate": "Wed, 01 Jul 2026 13:00:47 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202607/03fa60ff120062cc51e952ee179f258f/6a450fd73d63327bc9a7eb33_made-in-america-still-1920x1080-1-842x450/made-in-america-still-1920x1080-1-842x450_thmb.jpg"
-  },
-  {
-    "title": "Hugging Face and Cerebras bring Gemma 4 to real-time voice AI",
-    "link": "https://huggingface.co/blog/cerebras-gemma4-voice-ai",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
     "source": "Hugging Face Blog",
     "description": "",
-    "pubDate": "Wed, 01 Jul 2026 00:00:00 GMT",
+    "pubDate": "Mon, 21 Dec 2026 18:12:39 GMT",
     "image": ""
   },
   {
-    "title": "ScarfBench: Benchmarking AI Agents for Enterprise Java Framework Migration",
-    "link": "https://huggingface.co/blog/ibm-research/scarfbench",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
     "source": "Hugging Face Blog",
     "description": "",
-    "pubDate": "Tue, 30 Jun 2026 18:32:50 GMT",
+    "pubDate": "Mon, 21 Dec 2026 17:08:49 GMT",
     "image": ""
   },
   {
-    "title": "NVIDIA BioNeMo Agent Toolkit Brings Accelerated AI to Life Sciences Researchers in Claude Science",
-    "link": "https://blogs.nvidia.com/blog/claude-science-bionemo-agent-toolkit/",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Thu, 17 Dec 2026 19:24:18 GMT",
+    "image": ""
+  },
+  {
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Thu, 17 Dec 2026 17:52:43 GMT",
+    "image": ""
+  },
+  {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "source": "Google DeepMind",
+    "description": "",
+    "pubDate": "Wed, 16 Dec 2026 20:03:38 +0000",
+    "image": ""
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "source": "Google DeepMind",
+    "description": "",
+    "pubDate": "Wed, 16 Dec 2026 16:00:35 +0000",
+    "image": ""
+  },
+  {
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "source": "Google DeepMind",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 18:01:30 +0000",
+    "image": ""
+  },
+  {
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "source": "Google DeepMind",
+    "description": "",
+    "pubDate": "Tue, 15 Dec 2026 17:53:30 +0000",
+    "image": ""
+  },
+  {
+    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+    "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
     "source": "NVIDIA Blog",
     "description": "",
-    "pubDate": "Tue, 30 Jun 2026 17:00:38 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202606/87fcaecc8e2e0705958c997424700a1a/6a43f6783d6332202b542014_anthropic-nvidia-842x450/anthropic-nvidia-842x450_thmb.jpg"
+    "pubDate": "Mon, 14 Dec 2026 17:00:57 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/6071297c53b920f3c0de6b40e3560801/6b2021343d633287bd5ea708_agentic-ai-corp-blog-custom-super-intelligence-1920x1080-6034700/agentic-ai-corp-blog-custom-super-intelligence-1920x1080-6034700_thmb.jpg?v=5d3ba779-302f-4103-b14c-afac6daa78de"
   },
   {
-    "title": "Start building with Nano Banana 2 Lite and Gemini Omni Flash",
-    "link": "https://deepmind.google/blog/start-building-with-nano-banana-2-lite-and-gemini-omni-flash/",
-    "source": "Google DeepMind",
-    "description": "",
-    "pubDate": "Tue, 30 Jun 2026 16:02:40 +0000",
-    "image": ""
-  },
-  {
-    "title": "How NVIDIA’s Inference Software Stack Powers the Lowest Token Cost",
-    "link": "https://blogs.nvidia.com/blog/inference-software-lowest-token-cost/",
+    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+    "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
     "source": "NVIDIA Blog",
     "description": "",
-    "pubDate": "Tue, 30 Jun 2026 15:00:57 GMT",
-    "image": "https://iprsoftwaremedia.com/219/files/202606/46eca8102541963ace8bb69d9d7d8481/6a43da813d6332962ecebe9c_press-inference-ai-aws-beat-1920x1080-1-842x450/press-inference-ai-aws-beat-1920x1080-1-842x450_thmb.jpg"
+    "pubDate": "Tue, 08 Dec 2026 16:12:03 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/f22ba06ff93f5066b1cd4fa034603f4a/6b182c6e3d6332a053265356_logo-lockup-social-perplexity-press-1920x1080-6050229-r2-842x450/logo-lockup-social-perplexity-press-1920x1080-6050229-r2-842x450_thmb.jpg?v=935262e7-959a-421c-a618-7703508ae10b"
   },
   {
-    "title": "Why Specialization Is Inevitable",
-    "link": "https://huggingface.co/blog/Dharma-AI/why-specialization-is-inevitable",
-    "source": "Hugging Face Blog",
+    "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+    "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+    "source": "NVIDIA Blog",
     "description": "",
-    "pubDate": "Tue, 30 Jun 2026 14:39:11 GMT",
-    "image": ""
+    "pubDate": "Mon, 07 Dec 2026 23:05:46 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/91f3c39c7fff56e8f7a0cdbc535c4339/6b173bfe3d6332e0b853e52b_26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-842x450/26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-842x450_thmb.jpg?v=7d0b0ea8-62f8-48c4-af68-ca7811f613d6"
   },
   {
-    "title": "<![CDATA[How ChatGPT adoption has expanded]]>",
-    "link": "https://openai.com/index/how-chatgpt-adoption-has-expanded",
-    "source": "OpenAI Blog",
+    "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+    "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+    "source": "NVIDIA Blog",
     "description": "",
-    "pubDate": "Tue, 30 Jun 2026 09:00:00 GMT",
-    "image": ""
+    "pubDate": "Mon, 07 Dec 2026 22:09:17 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/88a818bdf1af1f2a72b6c8b44bea537a/6b172ec53d63329d161c6749_agentic-ai-social-neurips-corp-blog-1920x1080-6014689/agentic-ai-social-neurips-corp-blog-1920x1080-6014689_thmb.jpg?v=9902b8fc-5b47-4cdc-b170-1f39d4f3b18b"
   },
   {
-    "title": "<![CDATA[Inside Genebench-Pro]]>",
-    "link": "https://openai.com/index/genebench-pro/case-studies",
-    "source": "OpenAI Blog",
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "source": "NVIDIA Blog",
     "description": "",
-    "pubDate": "Tue, 30 Jun 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Introducing GeneBench-Pro]]>",
-    "link": "https://openai.com/index/introducing-genebench-pro",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Tue, 30 Jun 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Core dump epidemiology: fixing an 18-year-old bug]]>",
-    "link": "https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Tue, 30 Jun 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "Featuring Every Eval Ever Results on Hugging Face Model Pages",
-    "link": "https://huggingface.co/blog/eee-community-evals",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Tue, 30 Jun 2026 00:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "DiScoFormer: One transformer for density and score, across distributions",
-    "link": "https://huggingface.co/blog/allenai/discoformer",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Mon, 29 Jun 2026 18:02:48 GMT",
-    "image": ""
-  },
-  {
-    "title": "<![CDATA[Mapping Europe’s AI Workforce Opportunity]]>",
-    "link": "https://openai.com/index/mapping-ai-jobs-transition-eu",
-    "source": "OpenAI Blog",
-    "description": "",
-    "pubDate": "Mon, 29 Jun 2026 07:00:00 GMT",
-    "image": ""
-  },
-  {
-    "title": "Introducing computer use in Gemini 3.5 Flash",
-    "link": "https://deepmind.google/blog/introducing-computer-use-in-gemini-3-5-flash/",
-    "source": "Google DeepMind",
-    "description": "",
-    "pubDate": "Wed, 24 Jun 2026 16:30:01 +0000",
-    "image": ""
-  },
-  {
-    "title": "Unlocking UK house-building with AI-accelerated planning",
-    "link": "https://deepmind.google/blog/unlocking-uk-house-building-with-ai-accelerated-planning/",
-    "source": "Google DeepMind",
-    "description": "UK government partners with Google DeepMind to build a new AI-powered prototype aimed at faster housing decisions.",
-    "pubDate": "Tue, 16 Jun 2026 21:29:50 +0000",
-    "image": "https://lh3.googleusercontent.com/kc7RMwXGDfJAoCsgs6pUuONGMXePGbvF_q_i8i-bWBBakQ91O8VYPk8cyHfpOD1uF-lw8Mk6pd2JpXofi5n4qNoNziPol46lBMmZuxoG9NKl16CW=w528-h297-n-nu-rw-lo"
-  },
-  {
-    "title": "Securing the future of AI agents",
-    "link": "https://deepmind.google/blog/securing-the-future-of-ai-agents/",
-    "source": "Google DeepMind",
-    "description": "Securing internal systems with an AI Control Roadmap, combining traditional safeguards and real-time monitoring.",
-    "pubDate": "Tue, 16 Jun 2026 15:46:31 +0000",
-    "image": "https://lh3.googleusercontent.com/X6w_t9eA7TLFiq3JMp1kXlon25qi9N6O0AxPyp7j0qOIu8oz-QDsaOP-oKz7FIuqlA3W1evDbeLYssDJM_fjkqeyscPO_fHJd0xeD0IoDlHkiUQW1w=w528-h297-n-nu-rw-lo"
+    "pubDate": "Thu, 03 Dec 2026 23:53:06 GMT",
+    "image": "https://iprsoftwaremedia.com/219/files/202612/8b2abb91d7405ef8d0716ce76eb29b41/6b1200ec3d6332349c300c3f_GTC_DC_Gilad_Shainer_1-842x450/GTC_DC_Gilad_Shainer_1-842x450_thmb.jpg?v=1ad4282e-7215-4c13-a472-de5ebe3b19af"
   }
 ]
