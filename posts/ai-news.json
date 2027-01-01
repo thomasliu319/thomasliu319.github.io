@@ -1,5 +1,21 @@
 [
   {
+    "title": "AI is coming up with math that even experts find strange",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Thu, 31 Dec 2026 19:27:58 +0000",
+    "image": ""
+  },
+  {
+    "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source": "TechCrunch AI",
+    "description": "",
+    "pubDate": "Thu, 31 Dec 2026 18:30:00 +0000",
+    "image": ""
+  },
+  {
     "title": "How to get the AI pop-ups in your Google Docs to go away",
     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "source": "TechCrunch AI",
@@ -16,27 +32,19 @@
     "image": ""
   },
   {
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "link": "https://huggingface.co/blog/agentic-resource-discovery",
+    "source": "Hugging Face Blog",
+    "description": "",
+    "pubDate": "Wed, 30 Dec 2026 00:00:00 GMT",
+    "image": ""
+  },
+  {
     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
     "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
     "source": "TechCrunch AI",
     "description": "",
     "pubDate": "Tue, 29 Dec 2026 23:23:56 +0000",
-    "image": ""
-  },
-  {
-    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Tue, 29 Dec 2026 20:15:00 +0000",
-    "image": ""
-  },
-  {
-    "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
-    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-    "source": "TechCrunch AI",
-    "description": "",
-    "pubDate": "Tue, 29 Dec 2026 16:05:00 +0000",
     "image": ""
   },
   {
@@ -125,14 +133,6 @@
     "source": "Hugging Face Blog",
     "description": "",
     "pubDate": "Thu, 17 Dec 2026 19:24:18 GMT",
-    "image": ""
-  },
-  {
-    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-    "source": "Hugging Face Blog",
-    "description": "",
-    "pubDate": "Thu, 17 Dec 2026 17:52:43 GMT",
     "image": ""
   },
   {
